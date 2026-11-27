@@ -788,6 +788,11 @@ If you're unsure whether you've made the best design you can when you're done - 
       Van Richten
     </span>
   </a>
+  <a href="tanis.html">
+    <span class="championLink" id="tanis" style="background-image:url(images/portraits/thumbs/tanis.png)">
+      Tanis
+    </span>
+  </a>
 </span>
 <span class="championLinkColumn">
   <span class="championLinkHeader">

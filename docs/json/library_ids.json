@@ -185,8 +185,9 @@
 			"layoutId": "y96BqfZqf2c0CN3Gxf_-L",
 			"type": "damage",
 			"dps": 2.03E+40,
-			"hidden": true,
-			"championIds": []
+			"championIds": [
+				182
+			]
 		},
 		{
 			"coreId": 1,
@@ -846,8 +847,9 @@
 			"layoutId": "pwZNHDXKx6rKDG4m7cTuW",
 			"type": "damage",
 			"dps": 1.54E+41,
-			"hidden": true,
-			"championIds": []
+			"championIds": [
+				182
+			]
 		},
 		{
 			"coreId": 2,
@@ -1612,7 +1614,8 @@
 				71,
 				92,
 				97,
-				176
+				176,
+				182
 			]
 		},
 		{
@@ -1825,7 +1828,8 @@
 				176,
 				177,
 				180,
-				181
+				181,
+				182
 			]
 		},
 		{
@@ -1919,7 +1923,8 @@
 				175,
 				176,
 				180,
-				181
+				181,
+				182
 			]
 		},
 		{
@@ -4214,6 +4219,7 @@
 		"181": "morte",
 		"182": "tanis",
 		"183": "tika",
-		"184": "goldmoon"
+		"184": "goldmoon",
+		"185": "breezy"
 	}
 }
